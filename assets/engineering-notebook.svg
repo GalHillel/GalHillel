@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="226" viewBox="0 0 1080 226" role="img" aria-labelledby="title desc">
+<title id="title">Gal Hillel — software engineering notebook</title><desc id="desc">Selected work in backend systems, developer tools and product engineering. A small commit graph assembles on the right.</desc>
+<style>
+  .trace { stroke-dasharray: 400; stroke-dashoffset: 0; animation: draw 1.5s ease-out 1; }
+  @keyframes draw { from { stroke-dashoffset: 400; } to { stroke-dashoffset: 0; } }
+  @media (prefers-reduced-motion: reduce) { .trace { animation: none; } }
+</style>
+<rect x="1" y="1" width="1078" height="224" rx="18" fill="#152820" stroke="#446452" stroke-width="2"/>
+<path d="M34 54H1046M34 190H1046M764 68V176" stroke="#466253" stroke-width="1"/>
+<text x="41" y="36" fill="#b8d5c3" font-family="monospace" font-size="17" letter-spacing="3">ENGINEERING NOTEBOOK</text>
+<text x="42" y="122" fill="#f6f2e8" font-family="system-ui,sans-serif" font-weight="700" font-size="58">Gal Hillel</text>
+<text x="46" y="163" fill="#c5ddcd" font-family="system-ui,sans-serif" font-size="23">Backend systems · Developer tools · Product engineering</text>
+<g fill="none" stroke-linecap="round" stroke-width="3"><path class="trace" d="M815 133H1024" stroke="#9bcbb0"/><path class="trace" d="M860 133C882 133 882 95 906 95H942C967 95 967 133 990 133" stroke="#e9bb79"/><path class="trace" d="M906 133C926 133 926 166 947 166H972" stroke="#8cae9d"/></g>
+<g fill="#152820" stroke="#b2dbc2" stroke-width="3"><circle cx="819" cy="133" r="5"/><circle cx="860" cy="133" r="5"/><circle cx="906" cy="133" r="5"/><circle cx="992" cy="133" r="5"/><circle cx="1020" cy="133" r="5"/></g>
+<g fill="#152820" stroke="#e9bb79" stroke-width="3"><circle cx="907" cy="95" r="5"/><circle cx="942" cy="95" r="5"/></g>
+<text x="42" y="209" fill="#b8d5c3" font-family="monospace" font-size="12" letter-spacing="2">SELECTED PUBLIC WORK</text>
+</svg>
