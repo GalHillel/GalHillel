@@ -10,7 +10,7 @@ I build backend systems, developer tools, and web products. I have a B.Sc. in Co
 
 | Project | What I built | Where to look |
 | :--- | :--- | :--- |
-| **[Deep](https://github.com/GalHillel/Deep)** | A Python version control system. Its object store, commit graph, packfiles, and write-ahead log separate storage from recovery. | [Architecture](https://github.com/GalHillel/Deep/blob/main/docs/ARCHITECTURE.md) |
+| **[Deep](https://github.com/GalHillel/Deep)** | A Python version control system. Its object store, commit graph, packfiles, and write-ahead log separate storage from recovery. | [Architecture](https://github.com/GalHillel/Deep#architecture-30-second-version) |
 | **[Synaptome](https://github.com/GalHillel/synaptome)** | A local-first registry for coding-tool skills, agents, and MCP servers. Discovery, approval, installation, and activation are separate steps. | [Acceptance matrix](https://github.com/GalHillel/synaptome/blob/main/docs/ACCEPTANCE_MATRIX.md) |
 | **[Shuk BaShehuna](https://www.shukbashehuna.co.il/)** | A storefront for a neighborhood shop, with inventory and order-fulfillment tools for the people running it. | [Public storefront](https://www.shukbashehuna.co.il/) |
 
