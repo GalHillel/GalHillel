@@ -1,20 +1,37 @@
-![Gal Hillel · Engineering notebook · Selected public work](assets/engineering-notebook.svg)
+![Gal Hillel • Signal / Systems • Backend, Developer Tools, DevOps](assets/signal-hero.svg)
 
-# Gal Hillel
+<p align="center"><strong><a href="#featured-builds">View projects ↗</a> &nbsp; · &nbsp; <a href="#packet-arcade">Open the lab ↗</a> &nbsp; · &nbsp; <a href="https://www.linkedin.com/in/galhillel1/">LinkedIn ↗</a></strong></p>
 
-I build backend systems, developer tools, and web products. I’m a Computer Science & Mathematics graduate from Ariel University and completed DevOps training at the Technion. At Ness Technologies I worked as an SAP systems implementor and built an internal web app for my team’s rollout tracking.
+## Featured builds
+
+<p align="center">
+  <a href="https://github.com/GalHillel/Deep#architecture-30-second-version"><img src="assets/signal-project-deep.svg" width="244" alt="Deep: open the engineering notes"></a>
+  <a href="https://github.com/GalHillel/synaptome/blob/main/docs/ACCEPTANCE_MATRIX.md"><img src="assets/signal-project-synaptome.svg" width="244" alt="Synaptome: open the engineering notes"></a>
+  <a href="https://github.com/GalHillel/teach-me-this-file/blob/main/DECISIONS.md"><img src="assets/signal-project-tutor.svg" width="244" alt="Teach Me This File: open the engineering notes"></a>
+</p>
+
+## Profile signal
+
+[![As of December 14, 2026: 607 contributions across 56 active days, 104 on the busiest day, and six featured repositories.](assets/signal-dashboard.svg)](https://github.com/GalHillel#contribution-activity)
+
+<sub>Snapshot of my GitHub contribution calendar, captured December 14, 2026. <a href="https://github.com/GalHillel#contribution-activity">View current activity ↗</a></sub>
+
+## Toolbox
+
+![Engineering toolbox: Python, Java, TypeScript, React, PostgreSQL, Linux, Docker and Git.](assets/signal-toolbox.svg)
+
+<details>
+<summary><strong>About me and the rest of my stack</strong></summary>
+
+I build backend systems, developer tools, and web products. I’m a Computer Science &amp; Mathematics graduate from Ariel University. At Ness Technologies I worked as an SAP systems implementor and built an internal web app for my team’s rollout tracking.
+
+I completed DevOps training at the Technion, including hands-on work with Linux, Bash, Git, Jenkins, Docker, Kubernetes, Terraform, Ansible, and NGINX. In my projects I also use Node.js, Next.js, SQL, Supabase, pytest, and Vitest.
 
 **Open to junior software engineering, DevOps, and selected freelance projects.**
 
-[Project gallery](#project-gallery) · [Packet Arcade](#packet-arcade) · [Workbench](#workbench) · [LinkedIn](https://www.linkedin.com/in/galhillel1/)
+</details>
 
-## Project gallery
-
-<p align="center">
-  <a href="https://github.com/GalHillel/Deep#architecture-30-second-version"><img src="assets/field-guide-deep.svg" width="243" alt="Deep: Version control. Open technical notes."></a>
-  <a href="https://github.com/GalHillel/synaptome/blob/main/docs/ACCEPTANCE_MATRIX.md"><img src="assets/field-guide-synaptome.svg" width="243" alt="Synaptome: Local-first tooling. Open technical notes."></a>
-  <a href="https://github.com/GalHillel/teach-me-this-file/blob/main/DECISIONS.md"><img src="assets/field-guide-tutor.svg" width="243" alt="Teach Me: AI lesson engine. Open technical notes."></a>
-</p>
+## Engineering notes
 
 <details>
 <summary><strong>01 / Deep: What if a write gets interrupted?</strong></summary>
@@ -77,18 +94,4 @@ This animation illustrates one retry path from my Python networking lab. It isn�
 
 </details>
 
-## Workbench
-
-![Workbench: Python, Java and TypeScript; Linux, Docker and Git; PostgreSQL, pytest and Vitest.](assets/workbench.svg)
-
-<details>
-<summary><strong>Expand the stack and training</strong></summary>
-
-- **Backend and data:** Python, Java, TypeScript/JavaScript, Node.js, REST APIs, SQL, PostgreSQL, MySQL, MongoDB.
-- **Web:** React, Next.js, Supabase, Tailwind CSS.
-- **Systems:** C and C++ foundations, Linux, Bash, sockets, multithreading.
-- **Delivery and tests:** Git, Docker, pytest, Vitest. Technion labs covered Jenkins, Kubernetes, Terraform, Ansible, and NGINX.
-
-</details>
-
-[Connect on LinkedIn](https://www.linkedin.com/in/galhillel1/) · [Browse repositories](https://github.com/GalHillel?tab=repositories)
+[Explore the repositories ↗](https://github.com/GalHillel?tab=repositories) · [Connect on LinkedIn ↗](https://www.linkedin.com/in/galhillel1/)
