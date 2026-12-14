@@ -1,35 +1,35 @@
-<h1 align="center">Hi there 👋, I'm Gal</h1>
-<h3 align="center">Computer Science and Mathematics Student at Ariel University</h3>
+![Gal Hillel · Engineering notebook · Selected public work](assets/engineering-notebook.svg)
 
-<h3 align="center"> 
-  
-![](https://visitor-badge.laobi.icu/badge?page_id=GalHillel) 
-[![Github](https://img.shields.io/github/followers/GalHillel?label=Followers&style=social)](https://github.com/GalHillel) 
-[![GitHub stars](https://img.shields.io/github/stars/GalHillel?label=Stars&style=social)](https://github.com/GalHillel)
+# Gal Hillel
 
-<h1 align="center">📈 My Stats:</h1>
-  
-  <p align="center">
-<a href="https://github.com/anuraghazra/convoychat">
-  <img src="https://github-readme-stats.vercel.app/api?username=GalHillel&show_icons=true&theme=slateorange&layout=compact&line_height=20" />
-</a>
-</p>
+I build backend systems, developer tools, and web products. I have a B.Sc. in Computer Science and Mathematics from Ariel University and completed DevOps training at the Technion. At Ness Technologies I worked as an SAP systems implementor and built an internal web app for my team's rollout tracking.
 
-<p align="center">
-<a href="https://github.com/anuraghazra/github-readme-stats">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=GalHillel&theme=slateorange&layout=compact" />
-</a>
-</p>
+**Open to junior software engineering and DevOps roles, and selected freelance projects.** · [LinkedIn](https://www.linkedin.com/in/galhillel1/)
 
-    
-## :hammer_and_wrench: Languages
-<img src="https://github.com/devicons/devicon/blob/master/icons/java/java-original-wordmark.svg" title="Java" alt="Java" width="40" height="40"/>  <img src="https://github.com/devicons/devicon/blob/master/icons/python/python-original.svg" title="Python" alt="Python" width="40" height="40"/>  <img src="https://github.com/devicons/devicon/blob/master/icons/c/c-original.svg" title="C" alt="C" width="40" height="40"/>  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/cplusplus/cplusplus-original.svg" title="C++" alt="C++" width="40" height="40"/>  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mysql/mysql-original-wordmark.svg" title="MySQL" alt="MySQL" width="40" height="40"/>
+## Start here
 
-## :computer: IDEs and Text Editors
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/intellij/intellij-original.svg" width="40" height="40" /> <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/jetbrains/jetbrains-original.svg" width="40" height="40" /> <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/vscode/vscode-original.svg" width="40" height="40" />
+| Project | What I built | Where to look |
+| :--- | :--- | :--- |
+| **[Deep](https://github.com/GalHillel/Deep)** | A Python version control system. Its object store, commit graph, packfiles, and write-ahead log separate storage from recovery. | [Architecture](https://github.com/GalHillel/Deep/blob/main/docs/ARCHITECTURE.md) |
+| **[Synaptome](https://github.com/GalHillel/synaptome)** | A local-first registry for coding-tool skills, agents, and MCP servers. Discovery, approval, installation, and activation are separate steps. | [Acceptance matrix](https://github.com/GalHillel/synaptome/blob/main/docs/ACCEPTANCE_MATRIX.md) |
+| **[Shuk BaShehuna](https://www.shukbashehuna.co.il/)** | A storefront for a neighborhood shop, with inventory and order-fulfillment tools for the people running it. | [Public storefront](https://www.shukbashehuna.co.il/) |
 
-## :octocat: Version Control
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/github/github-original.svg" width="40" height="40" />
+<details>
+<summary><strong>More projects: AI, networking, computer vision, and mobile</strong></summary>
 
-## :penguin: Operating Systems
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/ubuntu/ubuntu-plain.svg" width="40" height="40" />
+- **[Teach Me This File](https://github.com/GalHillel/teach-me-this-file)**: a document-to-lesson app. The model proposes plans and grades; application code validates the result and decides how the lesson moves forward.
+- **[Network Protocol Simulator](https://github.com/GalHillel/Network-Protocol-Simulator)**: a Python socket-programming lab with a small reliable-UDP file-transfer protocol and TCP as a comparison.
+- **[Photogrammetry capstone](https://github.com/GalHillel/Final-Project-PhotoGrammetry)**: a pipeline that selects frames from video, builds point clouds, and merges them into a single model.
+- **[EventUs](https://github.com/GalHillel/EventUs)**: an Android event app with a Java client, NestJS API, and MongoDB.
+- **OurGlass**: a shared-finance web app using Next.js and PostgreSQL. Its source and household data are private.
+
+</details>
+
+## Tools I work with
+
+- **Backend and data:** Python, Java, TypeScript/JavaScript, Node.js, REST APIs, SQL, PostgreSQL, MySQL, MongoDB.
+- **Web:** React, Next.js, Supabase, Tailwind CSS.
+- **Systems:** C and C++ foundations, Linux, Bash, sockets, multithreading.
+- **Delivery and tests:** Git, pytest, Vitest, Docker, and hands-on training with Jenkins, Kubernetes, Terraform, Ansible, and NGINX.
+
+I’m interested in work where I can build something end to end, test the failure paths, and make it easier for someone else to run.
