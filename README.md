@@ -1,6 +1,10 @@
 ![Gal Hillel • Signal / Systems • Backend, Developer Tools, DevOps](assets/signal-hero.svg)
 
-<p align="center"><strong><a href="#featured-builds">View projects</a> &nbsp; · &nbsp; <a href="#packet-arcade">Open the lab</a> &nbsp; · &nbsp; <a href="https://www.linkedin.com/in/galhillel1/">LinkedIn</a></strong></p>
+[![Open the interactive Signal / Systems dashboard: projects, GitHub stats, arcade, and career timeline.](assets/signal-control-panel.svg)](https://galhillel.github.io/GalHillel/)
+
+<p align="center"><strong><a href="https://galhillel.github.io/GalHillel/#projects">Project explorer</a> &nbsp; · &nbsp; <a href="https://galhillel.github.io/GalHillel/#github">GitHub stats</a> &nbsp; · &nbsp; <a href="https://galhillel.github.io/GalHillel/#arcade">Play arcade</a> &nbsp; · &nbsp; <a href="https://galhillel.github.io/GalHillel/#about">Experience &amp; education</a></strong></p>
+
+Backend, developer tools, and DevOps. B.Sc. in Computer Science &amp; Mathematics from Ariel University, with DevOps training at the Technion. [LinkedIn](https://www.linkedin.com/in/galhillel1/)
 
 ## Featured builds
 
