@@ -1,104 +1,11 @@
-<a href="#about-me"><img src="assets/signal-hero.svg" alt="Gal Hillel — Signal / Systems. Read about Gal."></a>
-
-<p align="center"><strong><a href="#projects">Projects</a> &nbsp; · &nbsp; <a href="#about-me">About me</a> &nbsp; · &nbsp; <a href="#experience">Experience</a> &nbsp; · &nbsp; <a href="#technology-stack">Technologies</a> &nbsp; · &nbsp; <a href="#github-stats">GitHub stats</a> &nbsp; · &nbsp; <a href="#arcade">Arcade</a></strong></p>
-
-## Projects
-
-<p align="center">
-  <a href="https://github.com/GalHillel/Deep"><img width="249" src="assets/panel-project-deep.svg" alt="Deep — open the GitHub repository"></a>
-  <a href="https://github.com/GalHillel/synaptome"><img width="249" src="assets/panel-project-synaptome.svg" alt="Synaptome — open the GitHub repository"></a>
-  <a href="https://github.com/GalHillel/teach-me-this-file"><img width="249" src="assets/panel-project-tutor.svg" alt="Teach Me This File — open the GitHub repository"></a>
-</p>
-<p align="center">
-  <a href="https://github.com/GalHillel/Network-Protocol-Simulator"><img width="249" src="assets/panel-project-network.svg" alt="Network Protocol Simulator — open the GitHub repository"></a>
-  <a href="https://github.com/GalHillel/Final-Project-PhotoGrammetry"><img width="249" src="assets/panel-project-vision.svg" alt="Photogrammetry capstone — open the GitHub repository"></a>
-  <a href="https://github.com/GalHillel/DevOps-Deploy-Task"><img width="249" src="assets/panel-project-deploy.svg" alt="NGINX deployment lab — open the GitHub repository"></a>
-</p>
-
-<details>
-<summary><strong>See three more builds</strong></summary>
-
-- **[Shuk BaShehuna](https://www.shukbashehuna.co.il/):** A storefront for a neighborhood grocery business, with stock and order-fulfillment tools for the people running it.
-- **OurGlass:** A shared-finance PWA built with Next.js and PostgreSQL, with real-time features and validated AI tool calls. Source and household data are private.
-- **[EventUs](https://github.com/GalHillel/EventUs):** A team-built Android app with a Java client, a NestJS API, and MongoDB.
-
-</details>
-
-## About me
-
-I’m Gal, a Computer Science &amp; Mathematics graduate in Petah Tikva. I build software at two ends of the stack: Python systems that handle storage, networking and recovery, and TypeScript applications that turn a workflow into something people can actually use. I care about what happens when a write is interrupted, a packet is dropped, or a user needs to recover from a mistake.
-
-- **Systems:** [Deep](https://github.com/GalHillel/Deep#architecture-30-second-version) shows how I think about data integrity, version history, and recovery; [Network Protocol Simulator](https://github.com/GalHillel/Network-Protocol-Simulator/blob/main/docs/rudp-design.md) shows how I test retransmissions and timeouts.
-- **Product:** I built a rollout-tracking tool at Ness and a storefront for a neighborhood grocery shop, with workflows for the people using it day to day.
-- **Developer tooling and AI:** [Synaptome](https://github.com/GalHillel/synaptome/blob/main/docs/ACCEPTANCE_MATRIX.md) separates discovery, review, and activation; [Teach Me This File](https://github.com/GalHillel/teach-me-this-file/blob/main/DECISIONS.md) keeps lesson progression under application control rather than letting the model decide.
-
-**Open to junior software engineering, DevOps and selected freelance projects.** [Connect on LinkedIn](https://www.linkedin.com/in/galhillel1/)
-
-## Experience
-
-<img src="assets/panel-experience.svg" alt="Experience: Ness Technologies, SAP Systems Implementor; Technion, DevOps Professional Certification; Ariel University, B.Sc. Computer Science and Mathematics.">
-
-<details>
-<summary><strong>Read the career timeline</strong></summary>
-
-| Where | What I did |
-| :-- | :-- |
-| **Ness Technologies** · Dec 2025 – Oct 2026 | SAP Systems Implementor. Worked with S/4HANA materials and warehouse workflows, investigated data and workflow problems, and built an internal web app to centralize rollout tracking. |
-| **Technion** · DevOps Professional Certification | Completed hands-on training in Linux, Bash, Git, Jenkins, Docker, Kubernetes, Terraform, Ansible, and NGINX. [Deployment lab](https://github.com/GalHillel/DevOps-Deploy-Task) demonstrates the automated HTTPS setup. |
-| **Ariel University** · B.Sc. Computer Science &amp; Mathematics | Studied algorithms, operating systems, databases, and computer networks. Built [a photogrammetry pipeline](https://github.com/GalHillel/Final-Project-PhotoGrammetry) to turn video frames into a combined 3D point cloud. |
-
-</details>
-
-## Technology stack
-
-<img src="assets/panel-stack.svg" alt="Engineering stack: Python, Java, TypeScript, SQL, React, Next.js, Node.js, PostgreSQL, Docker, Jenkins, pytest and Vitest.">
-
-<details>
-<summary><strong>See where I use each tool</strong></summary>
-
-| Area | Tools | Example |
-| :-- | :-- | :-- |
-| Backend &amp; systems | Python, Java, TypeScript/JavaScript, Node.js, REST, Bash, Linux. Foundations in C and C++. | [Deep](https://github.com/GalHillel/Deep) and [Network Protocol Simulator](https://github.com/GalHillel/Network-Protocol-Simulator). |
-| Web &amp; databases | React, Next.js, PostgreSQL, MySQL, MongoDB, Supabase and Tailwind. | OurGlass, [Shuk BaShehuna](https://www.shukbashehuna.co.il/) and [EventUs](https://github.com/GalHillel/EventUs). |
-| Test &amp; delivery | Git, Docker, pytest, Vitest. Jenkins, Kubernetes, Terraform and Ansible in DevOps training. | [NGINX deployment lab](https://github.com/GalHillel/DevOps-Deploy-Task) and [Teach Me This File](https://github.com/GalHillel/teach-me-this-file). |
-
-</details>
-
-## GitHub stats
-
-<a href="https://github.com/GalHillel#contribution-activity"><img src="assets/signal-dashboard.svg" alt="607 contributions and 56 active days as of December 14, 2026. Open current GitHub contribution activity."></a>
-
-<img src="assets/signal-public-repos.svg" alt="25 public repositories, 22 non-fork repositories, one star, one fork received and two open issues or pull requests, public snapshot.">
-<img src="assets/signal-language-mix.svg" alt="Public code mix: Python 41.1%, TypeScript 34.2%, JavaScript 16.9%, Java 4.3%, plus eleven other languages.">
-
-<details>
-<summary><strong>Open all 15 measured languages</strong></summary>
-
-Python 41.1% · TypeScript 34.2% · JavaScript 16.9% · Java 4.3% · HTML 0.9% · CSS 0.7% · C 0.5% · PowerShell 0.4% · HCL 0.4% · Shell 0.3% · PLpgSQL 0.2% · Jupyter Notebook 0.1% · Dockerfile 0.1% · Makefile &lt;0.05% · Batchfile &lt;0.05%.
-
-GitHub public data, captured December 14, 2026. Language shares are rounded byte counts from 22 public non-fork repositories, not skill ratings.
-
-</details>
-
-## Arcade
-
-<a href="https://galhillel.github.io/GalHillel/?v=2#arcade"><img src="assets/packet-arcade.svg" alt="Packet Relay animation — open the playable arcade with Commit Maze, Packet Relay and Commit Triage."></a>
-
-<details>
-<summary><strong>Stay here: play the lost-ACK mini challenge</strong></summary>
-
-The receiver processed DATA #7, but ACK #7 got lost. What should the sender do?
-
-<details>
-<summary>Send DATA #8 now</summary>
-
-Not yet. In stop-and-wait, the sender must confirm #7 before moving on.
-
-</details>
-<details>
-<summary>Retry DATA #7 after the timeout</summary>
-
-**Recovered.** The receiver recognizes the duplicate, acknowledges #7 again, and avoids applying the same payload twice. [Read the protocol design](https://github.com/GalHillel/Network-Protocol-Simulator/blob/main/docs/rudp-design.md).
-
-</details>
-</details>
+<div><a href="#about-me"><img src="assets/board-header.svg" width="100%" alt="Gal Hillel. Signal and Systems. Read about Gal."></a></div>
+<div><a href="#projects"><img src="assets/board-nav-0.svg" width="17%" alt="Projects"></a><a href="#about-me"><img src="assets/board-nav-1.svg" width="17%" alt="About me"></a><a href="#experience"><img src="assets/board-nav-2.svg" width="16%" alt="Experience"></a><a href="#technology-stack"><img src="assets/board-nav-3.svg" width="16%" alt="Technologies"></a><a href="#github-stats"><img src="assets/board-nav-4.svg" width="17%" alt="GitHub stats"></a><a href="#arcade"><img src="assets/board-nav-5.svg" width="17%" alt="Arcade"></a></div>
+<div><a name="projects"></a><a href="#projects"><img src="assets/board-projects-cap.svg" width="100%" alt="Featured projects"></a></div>
+<div><a href="https://github.com/GalHillel/Deep"><img src="assets/board-deep.svg" width="34%" alt="Open Deep on GitHub"></a><a href="https://github.com/GalHillel/synaptome"><img src="assets/board-synaptome.svg" width="32%" alt="Open Synaptome on GitHub"></a><a href="https://github.com/GalHillel/teach-me-this-file"><img src="assets/board-tutor.svg" width="34%" alt="Open Teach Me This File on GitHub"></a></div>
+<div><a href="https://github.com/GalHillel/Network-Protocol-Simulator"><img src="assets/board-network.svg" width="34%" alt="Open Network Protocol Simulator on GitHub"></a><a href="https://github.com/GalHillel/Final-Project-PhotoGrammetry"><img src="assets/board-vision.svg" width="32%" alt="Open Photogrammetry Capstone on GitHub"></a><a href="https://github.com/GalHillel/DevOps-Deploy-Task"><img src="assets/board-deploy.svg" width="34%" alt="Open NGINX Deployment Lab on GitHub"></a></div>
+<div><a name="about-me"></a><a href="#about-me"><img src="assets/board-about.svg" width="100%" alt="About Gal Hillel: computer science and mathematics graduate based in Petah Tikva. Builds Python systems, developer tools and TypeScript products; open to junior software engineering, DevOps and selected freelance projects."></a></div>
+<div><a name="experience"></a><a href="#experience"><img src="assets/board-experience.svg" width="100%" alt="Experience: Ness Technologies, SAP Systems Implementor December 2025 to October 2026, internal rollout tracking app; Technion DevOps Professional Certification; Ariel University B.Sc. in Computer Science and Mathematics and Python photogrammetry capstone."></a></div>
+<div><a name="technology-stack"></a><a href="#technology-stack"><img src="assets/board-stack.svg" width="100%" alt="Technology stack: Python, Java, TypeScript, SQL, Linux, Bash, Git, REST, C and C++ foundations, React, Next.js, Node.js, PostgreSQL, MySQL, MongoDB, Supabase, Tailwind, Docker, pytest, Vitest, and DevOps training in Jenkins, Kubernetes, Terraform, Ansible and NGINX."></a></div>
+<div><a name="github-stats"></a><a href="https://github.com/GalHillel#contribution-activity"><img src="assets/board-stats.svg" width="100%" alt="GitHub stats captured December 14, 2026: 607 contributions, 56 active days, most active day 104. 25 public repositories, 22 non-fork, 3 forks, 1 star received, 1 fork received, 2 open issues or PRs, 0 followers, 1 following, 0 public gists or archived repositories. Open current contribution activity."></a></div>
+<div><a href="#technology-stack"><img src="assets/board-languages.svg" width="100%" alt="Fifteen measured languages from 22 public non-fork repositories. Python 41.1%, TypeScript 34.2%, JavaScript 16.9%, Java 4.3%, followed by HTML, CSS, C, PowerShell, HCL, Shell, PLpgSQL, Jupyter Notebook, Dockerfile, Makefile and Batchfile."></a></div>
+<div><a name="arcade"></a><a href="https://galhillel.github.io/GalHillel/?v=2#arcade"><img src="assets/board-arcade.svg" width="100%" alt="Open Commit Maze, Packet Relay and Commit Triage in the playable arcade."></a></div>
