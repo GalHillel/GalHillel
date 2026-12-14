@@ -1,6 +1,6 @@
 ![Gal Hillel • Signal / Systems • Backend, Developer Tools, DevOps](assets/signal-hero.svg)
 
-<p align="center"><strong><a href="#featured-builds">View projects ↗</a> &nbsp; · &nbsp; <a href="#packet-arcade">Open the lab ↗</a> &nbsp; · &nbsp; <a href="https://www.linkedin.com/in/galhillel1/">LinkedIn ↗</a></strong></p>
+<p align="center"><strong><a href="#featured-builds">View projects</a> &nbsp; · &nbsp; <a href="#packet-arcade">Open the lab</a> &nbsp; · &nbsp; <a href="https://www.linkedin.com/in/galhillel1/">LinkedIn</a></strong></p>
 
 ## Featured builds
 
@@ -14,7 +14,7 @@
 
 [![As of December 14, 2026: 607 contributions across 56 active days, 104 on the busiest day, and six featured repositories.](assets/signal-dashboard.svg)](https://github.com/GalHillel#contribution-activity)
 
-<sub>Snapshot of my GitHub contribution calendar, captured December 14, 2026. <a href="https://github.com/GalHillel#contribution-activity">View current activity ↗</a></sub>
+<sub>Snapshot of my GitHub contribution calendar, captured December 14, 2026. <a href="https://github.com/GalHillel#contribution-activity">View current activity</a></sub>
 
 ## Toolbox
 
@@ -94,4 +94,4 @@ This animation illustrates one retry path from my Python networking lab. It isn�
 
 </details>
 
-[Explore the repositories ↗](https://github.com/GalHillel?tab=repositories) · [Connect on LinkedIn ↗](https://www.linkedin.com/in/galhillel1/)
+[Explore the repositories](https://github.com/GalHillel?tab=repositories) · [Connect on LinkedIn](https://www.linkedin.com/in/galhillel1/)
